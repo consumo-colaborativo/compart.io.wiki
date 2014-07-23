@@ -20,7 +20,8 @@ The server folder is where all the files regarding back-end are located:
 * ./model/ contains all your ORM (object-role modeling) models (called Schemas in mongoose).
 * ./modules/ contains all javascript functions executed in server.
 * ./views/ contains your view-templates (using any templating language supported in express).
-* .router.js contains the routes, template rendering and dispatching. 
+* ./routes/ contains the routes for each model.
+* .router.js contains the main routes, template rendering and dispatching. 
 
 **config/**
 
