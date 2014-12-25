@@ -13,7 +13,6 @@
 - **isActive** (boolean, default: false)
 - **created** (date) 
 - **updated** (date) 
-- **IATA_code** (unique, string)
 
 
 ## Users
