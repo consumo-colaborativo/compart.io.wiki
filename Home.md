@@ -3,6 +3,8 @@
 We will be including information about how to contribute to every aspect of the compart.io community as a programmer, designer, tester and more. Things like naming convention, settings, documentation, licensing, etc. will be explained so everybody follows the same working methodology 
 
 ## Programming
+* [[Database]] scheme
+
 ### Environment Settings
 Next are the main folders and their content explained so every programmer can find out where to locate the files when working on front-end or back-end.
 
