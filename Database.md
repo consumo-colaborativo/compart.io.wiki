@@ -19,13 +19,14 @@
 - **_id**
 - **firstName** (string)
 - **lastName** (string)
-- **displayName** (**firstName** + **lastName**)
+- **screen_name** (**firstName** + **lastName**)
 - **username** (required, unique)
 - **email** (required, unique)
 - **sign_up_stamp** (date, default: date.now)
 - **last_sign_in_stamp** (date, default: date.now)
 - **password_hash** (string)
 - **karma** (number, default: 0)
+- **street** (string)
 - **[city](#cities)** (_id)
 
 
