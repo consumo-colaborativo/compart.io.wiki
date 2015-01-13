@@ -19,4 +19,6 @@ Examples
 * `/:city/offers` route name `cityOffers`
 * `/:city/requests` route name `cityRequests`
 * `/:city/:compartioSlug` route name `compartio`
+* `/new/` route name `newCompartio`
+* `/about/` route name `about`
 
