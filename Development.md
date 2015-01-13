@@ -7,7 +7,6 @@
 * [[Database]] scheme
 
 ## Route conventions
-_**TODO: Review**_
 
 Convention is as follows:
 * Url has the plural like `/messages/`, `/users/`, `/users/:userId/photos`, `/users/:userId/references`
