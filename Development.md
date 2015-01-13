@@ -11,7 +11,6 @@
 Convention is as follows:
 * Url has the plural like `/messages/`, `/users/`, `/users/:userId/photos`, `/users/:userId/references`
 * The id is the singular name followed by `Id` like `userId`, `photoId`, etc
-* The route with the id is called nameSingle like `usersSingle`, `compartiosSingle`, etc
 
 Examples
 * `/users` route name `users`
