@@ -4,6 +4,7 @@ We will be including information about how to contribute to every aspect of the 
 
 ## Programming
 * [[Database]] scheme
+* [[Development]]
 
 ### Environment Settings
 Next are the main folders and their content explained so every programmer can find out where to locate the files when working on front-end or back-end.
