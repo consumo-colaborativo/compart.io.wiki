@@ -13,12 +13,7 @@ Convention is as follows:
 * The id is the singular name followed by `Id` like `userId`, `photoId`, etc
 
 Examples
-* `/users` route name `users`
-* `/users/:username` route name `usersSingle`
-* `/users/:username/edit` route name `usersSingleEdit`
-* `/users/:username/photos` route name `usersSinglePhotos`
-* `/users/:username/photos/edit` route name `usersSinglePhotosEdit`
-* `/users/:username/photos/:photoId` route name `usersSinglePhotosSingle`
-* `/users/:username/photos/:photoId/edit` route name `usersSinglePhotosSingleEdit`
-* `/messages` route name `messages`
-* `/messages/:userId` route name `messagesThread` - deviates because it is `userId` not `messageId`
+* `/user/:username` route name `usersSingle`
+* `/user/:username/edit` route name `usersSingleEdit`
+* `/:city/:compartioSlug` route name `cityCompartio`
+
